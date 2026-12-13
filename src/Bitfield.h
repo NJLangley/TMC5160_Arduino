@@ -72,7 +72,7 @@ private:
         Mask = 0x01
     };
 
-    typedef typename MinimumTypeHelper<Index + Bits>::type T;
+    typedef typename MinimumTypeHelper<Index + 1>::type T;
 public:
     BitField &operator=(bool value) {
         value_ = (value_ & ~((T)Mask << Index)) | ((T)value << Index);
